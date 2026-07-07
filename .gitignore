@@ -1,0 +1,28 @@
+# Virtual environment
+venv/
+backend/venv/
+
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Next.js build output
+.next/
+frontend/.next/
+
+# Environment files (secrets)
+.env
+.env.local
+backend/.env
+frontend/.env.local
+
+# Python cache and testing
+__pycache__/
+backend/__pycache__/
+backend/*/__pycache__/
+.pytest_cache/
+backend/.pytest_cache/
+
+# OS files
+.DS_Store
+Thumbs.db
